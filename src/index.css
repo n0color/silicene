@@ -1,0 +1,30 @@
+:root {
+  --background-color: #1E1E1E;
+  --text-color: #FFFFFF;
+  --accent-color: #FFD147;
+  --window-color: #2D2D2D;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+}
+a {
+  color: var(--text-color);
+  transition: color 0.2s;
+  &:hover {
+    color: var(--accent-color);
+    transition: color 0.2s;
+  }
+}
